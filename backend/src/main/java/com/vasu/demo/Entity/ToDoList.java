@@ -1,4 +1,4 @@
-package com.praveen.demo.Entity;
+package com.vasu.demo.Entity;
 
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;

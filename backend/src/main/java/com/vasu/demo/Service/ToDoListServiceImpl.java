@@ -1,9 +1,11 @@
-package com.praveen.demo.Service;
+package com.vasu.demo.Service;
 
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
-import com.praveen.demo.Entity.ToDoList;
-import com.praveen.demo.Repository.ToDoListRepository;
+
+import com.vasu.demo.Entity.ToDoList;
+import com.vasu.demo.Repository.ToDoListRepository;
+
 import java.util.List;
 
 @Service
