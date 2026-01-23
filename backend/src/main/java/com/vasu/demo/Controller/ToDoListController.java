@@ -1,4 +1,4 @@
-package com.praveen.demo.Controller;
+package com.vasu.demo.Controller;
 
 import java.util.List;
 import org.springframework.beans.factory.annotation.Autowired;
@@ -12,8 +12,8 @@ import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
-import com.praveen.demo.Entity.ToDoList;
-import com.praveen.demo.Service.ToDoListService;
+import com.vasu.demo.Entity.ToDoList;
+import com.vasu.demo.Service.ToDoListService;
 
 @RestController
 @RequestMapping("/api/todolist")

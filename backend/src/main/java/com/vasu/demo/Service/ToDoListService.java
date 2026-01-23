@@ -1,7 +1,8 @@
-package com.praveen.demo.Service;
+package com.vasu.demo.Service;
 
 import java.util.List;
-import com.praveen.demo.Entity.ToDoList;
+
+import com.vasu.demo.Entity.ToDoList;
 
 public interface ToDoListService {
 
